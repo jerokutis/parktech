@@ -48,6 +48,20 @@ Naršyklėje atidaryk terminale parodytą adresą, paprastai **http://127.0.0.1:
 
 Terminalą palik veikiantį, kol naudoji programėlę. Serverį sustabdysi paspaudęs **Ctrl+C**.
 
+## Vienas HTML failas demonstracijai
+
+Aplanke **`standalone/Parktech.html`** yra visa programėlė viename faile. Jį galima nusiųsti dėstytojai kaip priedą. Parsisiuntusi failą ji gali atidaryti jį naršyklėje (Chrome, Edge, Firefox arba Safari) dukart spustelėjusi failą arba per naršyklės meniu **File → Open File**. Naudok naršyklę, o ne el. pašto ar dokumentų peržiūrą.
+
+Programos kodas, stiliai, piktogramos ir šriftai įtraukti į HTML. Interneto ryšio, Node.js ir serverio nereikia. Rezervavimas, parkavimo veiksmai, istorija, administravimas ir simuliacija veikia lokaliai. Duomenys išsaugomi konkrečios naršyklės saugykloje, jei naršyklė leidžia ją naudoti vietiniams failams. Tavo naršyklėje sukurtos rezervacijos į siunčiamą failą neperkeliamos – gavėjas pradeda nuo demonstracinių duomenų.
+
+Po projekto pakeitimų naują HTML failą sukurk komanda:
+
+```sh
+npm run build:html
+```
+
+Komandą vykdyk įdiegęs priklausomybes (`npm ci`). Sugeneruotą `standalone/Parktech.html` siųsk kaip vieną failą. Šriftų šaltiniai ir licencijos saugomi `scripts/offline-fonts`; licencijos taip pat įterptos į patį HTML.
+
 ## Kaip išbandyti
 
 1. Pasirink aikštelę **P1**, **P2** arba **P3**.
